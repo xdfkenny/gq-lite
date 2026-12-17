@@ -1,0 +1,14 @@
+# Build outputs
+build/
+*.class
+*.jar
+
+# Third-party GlobalQuake extracted classes & javap dumps (never commit)
+ref/
+
+# Personal machine deploy scripts
+deploy/
+
+# Python cache
+__pycache__/
+*.pyc

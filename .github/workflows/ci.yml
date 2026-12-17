@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Compile and run LiteConfigTest
+        run: |
+          mkdir -p build/test-classes
+          javac --release 17 -encoding UTF-8 -d build/test-classes \
+            src/java/net/globalquake/lite/LiteConfig.java \
+            tests/java/net/globalquake/lite/LiteConfigTest.java
+          java -ea -cp build/test-classes net.globalquake.lite.LiteConfigTest
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m py_compile tools/extract-classes.py
