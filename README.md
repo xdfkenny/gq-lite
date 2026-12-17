@@ -27,11 +27,11 @@
 
 ```mermaid
 graph LR
-  JVM[GlobalQuake 1.1.2 JVM · -javaagent:gq-lite.jar] --> AGENT[LiteAgent.premain]
-  AGENT --> CFG[LiteConfig · gqlite.properties]
-  AGENT --> TRANS[LiteTransformer · ASM bytecode hooks]
-  TRANS -->|patches 5 classes| LITE[Lite runtime callbacks · CPU & station filter]
-  AGENT --> HOME[ReturnHome thread · primary server probe]
+  JVM["GlobalQuake 1.1.2 JVM · -javaagent:gq-lite.jar"] --> AGENT["LiteAgent.premain"]
+  AGENT --> CFG["LiteConfig · gqlite.properties"]
+  AGENT --> TRANS["LiteTransformer · ASM bytecode hooks"]
+  TRANS -->|"patches 5 classes"| LITE["Lite runtime callbacks · CPU & station filter"]
+  AGENT --> HOME["ReturnHome thread · primary server probe"]
 ```
 
 ### Measured impact
