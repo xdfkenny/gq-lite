@@ -133,6 +133,13 @@ Place `gqlite.properties` in `%APPDATA%\GlobalQuake\` (or pass `-Dgqlite.config=
 - Stations dropped by `stationMaxKm` cannot be opened in a station monitor window (raise `stationMaxKm` or set `0` to keep all stations).
 - Clicking **Apply** inside GlobalQuake's settings dialog persists the currently active in-memory values to `ui.properties`.
 
+## License and attribution
+
+Released under the [MIT License](LICENSE). gq-lite is an independent add-on for
+[GlobalQuake](https://github.com/xspanger3770/GlobalQuake) 1.1.2 (MIT License,
+Copyright (c) 2023 xspanger3770) and is not affiliated with the GlobalQuake
+project.
+
 ---
 
 <p align="center">
